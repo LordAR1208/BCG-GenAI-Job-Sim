@@ -1,0 +1,28 @@
+Welcome to the Financial Chatbot prototype!
+Ask about Microsoft, Tesla, or Apple financials for 2022, 2023, or 2024.
+You can ask about total revenue, net income, total assets, total liabilities, or cash flow.
+Type 'exit' or 'quit' to end the session.
+
+You: How has Microsoft's net income changed in 2024?
+Chatbot: Microsoft's net income in 2024 was $89,000 million, increased by $17,000 million compared to 2023.
+
+You: How has Tesla’s net income changed over the last year?
+Chatbot: Tesla's net income in 2024 was $7,100 million, decreased by $5,456 million compared to 2023.
+
+You: Tell me Apple’s operating cash flow in 2023
+Chatbot: Apple's cash flow from operating activities in 2023 was $110,543 million.
+
+You: What are Tesla’s total assets in 2022?
+Chatbot: Tesla's total assets in 2022 was $62,131 million.
+
+You: What about Microsoft’s total liabilities in 2024?
+Chatbot: Microsoft's total liabilities in 2024 was $200,000 million.
+
+You: Who is this chatbot for?
+Chatbot: Please specify a company: Microsoft, Tesla, or Apple.
+
+You: Tesla
+Chatbot: Sorry, I can only answer about total revenue, net income, total assets, total liabilities, or operating cash flow.
+
+You: exit
+Chatbot: Goodbye!
